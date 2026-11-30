@@ -1,21 +1,21 @@
 [Personal Learning Record](../../personal_journal/personal_journal.md) | [Session Notes](../sessions/README.md) 
 
-# Session 3
+session 3
 
-## Topics covered
-*What topics were covered in this session*
+dnsmasq is a lightweight, easily configurable DNS forwarder, caching DNS server, and DHCP/TFTP - it is designed for LANs
 
+we install ansible_controler to act as the DHCP server for the other VMs on the dhcp_network
 
+learning about how dnsmasq and DHCP works
+showing us the commands to spin it up on the VMs as well as altering the DHCP and DNS commands, and allowing the alternation of the dnsmasq configuration
 
-## Personal Notes and research following this session
-*Which class sessions and personal research refers to technology in this proposal. Link to examples.*
+showing the commands to check the that dnsmasq is actually running
+	sudo systemctl status dnsmasq
 
+also learning commands to check the dnsmasq configuration while being in a terminal
+	sudo cat '/etc/dnsmasq.conf'
 
-
-## Exercises and results
-*What exercises did you complete. What results. Screen shots and notes*
-
-
-
-## Summary of learning
-*What did you learn through these exercises*
+and the commands to launch the dnsmasq from the ansible controller
+	sudo su ansible
+	cd /vagrant/ansible/project-ansible/3-1
+	ansible-playbook -i inventory/dev/hosts.ini setup-dnsmasq-server.yml
