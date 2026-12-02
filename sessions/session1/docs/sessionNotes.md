@@ -3,18 +3,21 @@
 # Session 1 Notes and Exercises
 
 ## Git for Infrastructure as Code
+
 Git is now widely used as the backbone `source of truth` for managing infrastructure as code.
 In this class we will be using git extensively, so the first thing we need to consolidate is a basic understanding of how Git works
 
----
+\---
+
 **Exercise 1.1**
 
 Follow the notes in the usingGit folder the top of this repository in order to
+
 * create and personalise your gitHub account
 * create a personal fork of this repo
 * begin writing notes and recording your own work in your own fork for later use in your report
 
----
+\---
 
 ## Operating Systems
 
@@ -32,22 +35,25 @@ A type 1 hypervisor runs natively on the bare metal server. This is most often u
 
 A type 2 hypervisor runs on top of an already installed operating system. Typically this is what we use for experiments with your work PC.
 
-![alt text](./images/HypervisorTypes.png "Figure HypervisorTypes.png")
+!\[alt text](./images/HypervisorTypes.png "Figure HypervisorTypes.png")
 
 VMware Player and VirtualBox are widely used type 2 virtualisation frameworks which run on windows.
 
 # Virtualisation Examples
 
----
+\---
+
 **Exercise 1.2**
 
 Follow the notes below to install VirtualBox on your own PC or use virtualbox in the lab
+
 * install virtual box
 * install a virtual machine from the iso file in the lab D:/vm-iso-files
 
----
+\---
 
 ## Installing VirtualBox
+
 
 
 (Note VirtualBox is already installed on the university machines)
@@ -58,12 +64,12 @@ Other virtual box installers and iso files are here (i amusing version 7.2.4) ht
 
 Wen you install VirtualBox, I recommend that you also need to set the preferences to place the virtual machines in a location which is not on a network drive.
 
-![alt text](../vagrant-examples/images/virtaulBoxPreferences.png "Figure virtaulBoxPreferences.png")
+!\[alt text](../vagrant-examples/images/virtaulBoxPreferences.png "Figure virtaulBoxPreferences.png")
 
 # Building a VirtualBox machine from an .iso file
 
 It is perfectly possible to build virtual box machines from a downloaded DVD `.iso` file using the VirtualBox gui.
-You may already have done this. 
+You may already have done this.
 Lots of tutorials are available on line and the [VirtualBox documentation](https://www.virtualbox.org/wiki/Documentation) is quite useful
 
 Here is a tutorial for installing Rocky Linux on VirtualBox manually from an iso
@@ -81,19 +87,20 @@ Ubuntu:
 Ubuntu 24.04.5 https://releases.ubuntu.com/noble/](https://releases.ubuntu.com/noble/)
 
 
+
 Rocky Linux:
 
 [https://rockylinux.org/download](https://rockylinux.org/download)
 
 [Rocky 9.8 https://rockylinux.org/news/rocky-linux-9-8-ga-release](https://rockylinux.org/news/rocky-linux-9-8-ga-release)
 
-[Rocky 10 https://download.rockylinux.org/pub/rocky/10/isos/x86_64/](https://download.rockylinux.org/pub/rocky/10/isos/x86_64/)
+[Rocky 10 https://download.rockylinux.org/pub/rocky/10/isos/x86\_64/](https://download.rockylinux.org/pub/rocky/10/isos/x86_64/)
 
 Alma Liux:
 
 [https://almalinux.org/get-almalinux/](https://almalinux.org/get-almalinux/)
 
-[https://repo.almalinux.org/almalinux/10/isos/x86_64/](https://repo.almalinux.org/almalinux/10/isos/x86_64/)
+[https://repo.almalinux.org/almalinux/10/isos/x86\_64/](https://repo.almalinux.org/almalinux/10/isos/x86_64/)
 
 # Getting Started with Vagrant and Virtual Box
 
@@ -112,7 +119,7 @@ To fix this, vagrant allows a command which sets up port forwarding to the host 
 Uncomment the following line in the example vagrant files to enable port forwarding from port 80 on the guest to port 8080 on the host
 
 ```
-  config.vm.network "forwarded_port", guest: 80, host: 8080
+  config.vm.network "forwarded\\\_port", guest: 80, host: 8080
 ```
 
 (Note that you may need to use a port other than 8080 on the host machine if 8080 is already in use).
@@ -123,12 +130,13 @@ Read the notes on [Package Management](./package-management-apache.md) and see i
 
 ## Vagrant Provisioning
 
----
+\---
+
 **Exercise 1.4**
 
 Follow the notes below to automatically provision Apache on a vagrant box
 
----
+\---
 
 If you have managed to get Apache installed manually on the Ubuntu machine, we are going to do the same automatically from vagrant.
 
@@ -146,8 +154,9 @@ Uncomment the following lines in the vagrant file
      apt-get install -y apache2
   SHELL
 ```
- and restart the machine using
- 
+
+and restart the machine using
+
 ```
 vagrant up
 ```
@@ -155,10 +164,12 @@ vagrant up
 The shell provisioner runs the specified in line shell script and automatically installs and enables apache2 in Ubuntu.
 
 
----
+
+\---
+
 **Exercise 1.5 - more challenging**
 
-Having installed apache on Ubuntu, how would you do the same on Rocky Linux. 
+Having installed apache on Ubuntu, how would you do the same on Rocky Linux.
 
 There are a few more gotchas for you to debug.
 
@@ -169,4 +180,5 @@ A few hints
 3. you need to create the index.html page in /var/www/html/ before httpd will respond
 4. make sure the firewalld is not blocking http `sudo systemctl stop firewalld` will turn it off - but it would be better to allow http (see https://www.redhat.com/en/blog/firewalld-linux-firewall)
 
----
+\---
+

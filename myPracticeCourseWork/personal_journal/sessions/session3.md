@@ -1,6 +1,8 @@
 [Personal Learning Record](../../personal_journal/personal_journal.md) | [Session Notes](../sessions/README.md) 
 
-session 3
+session 3 - vagrant configuration
+
+We looked at confugring a DHCP session this session, this is a task that can be done with Ansible
 
 dnsmasq is a lightweight, easily configurable DNS forwarder, caching DNS server, and DHCP/TFTP - it is designed for LANs
 
@@ -19,3 +21,13 @@ and the commands to launch the dnsmasq from the ansible controller
 	sudo su ansible
 	cd /vagrant/ansible/project-ansible/3-1
 	ansible-playbook -i inventory/dev/hosts.ini setup-dnsmasq-server.yml
+
+The ansible playbook for establishing dnsmasq in order to provision a network with an DHCP system can be seen below
+----------------------------------------
+
+ubuntu-1            eth0_ip=                  eth0_mac=                     eth1_ip=192.168.100.10                  eth1_mac=08:00:27:FF:FF:A2    ansible_host=192.168.100.10   ansible_port=22
+
+-----------------------------------------
+the vagrant machine is named with a _ becuase vagrant does not allow for machines to be named using - (dashes) in the file we have named it with a dash becuase dns names cannot contain an underscore
+
+the ethner ip and mac are left blank as they are assigned by vagrant when the machine is created
