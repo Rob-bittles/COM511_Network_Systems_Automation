@@ -34,3 +34,7 @@ BELOW THIS LINE IS AN EXPERT OF WHAT AN APACHE PLAYBOOK LOOKS LIKE
       ansible.builtin.copy:
         src: ./files/examplewebpage.html
         dest: /var/www/html/examplewebpage.html
+
+
+
+when working with multiple vm, ensure you exit the vm before trying to ssh into another one - applies when trying to revalidate keys pinging them - Ansible project 1

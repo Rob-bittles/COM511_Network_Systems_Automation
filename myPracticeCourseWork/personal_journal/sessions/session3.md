@@ -31,3 +31,5 @@ ubuntu-1            eth0_ip=                  eth0_mac=                     eth1
 the vagrant machine is named with a _ becuase vagrant does not allow for machines to be named using - (dashes) in the file we have named it with a dash becuase dns names cannot contain an underscore
 
 the ethner ip and mac are left blank as they are assigned by vagrant when the machine is created
+
+change the address by stopping and rerunning the DNS masq and reassigning DHCP - screenshots can be found inside the images folder inside personal journal.
