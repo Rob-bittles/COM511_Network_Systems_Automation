@@ -19,5 +19,20 @@ This will be crucial for SCC because it makes the provisioning of a server on th
 
 During the pxe reboot that is necessary to log into Ubuntu instead of Rocky Linux (as this was previously installed on the hard disk). An error was encountered that meant that we were unable to find attached network devices like was supposed to happen so we changed the VM Settings to install form the hard disk instead of the Network devices. This is what allowed us to log into the ubuntu machine.
 
+Below are screenshots that Showcase the PXE boot installation process:
 
+showing the PXE boot guy where we can select a HTTP pxe boot:
+![alt text](../images/session4/PXE_gui.png "Figure PXE_gui.png")
+
+
+Screenshot showcasing the installation process of the Linux kernel:
+
+
+screenshot showcasing the installation of the ubuntu machine:
+![alt text](../images/session4/subiquity.png "Figure subiquity.png")
+
+
+screenshot showcasing Ubuntu has been installed and can be logged into:
+![alt text](../images/session4/ubuntu_login_pxe.png "Figure ubuntu_login_pxe.png")
+ubuntu_login_pxe
 
