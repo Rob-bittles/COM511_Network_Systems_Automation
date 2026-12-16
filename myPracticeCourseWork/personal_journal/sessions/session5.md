@@ -38,5 +38,42 @@ in order to run a second command all we have to do is to change the name of the 
 
 To remove a specific container we can run DOCKER RM <containers name / id>
 
-To remove all the docker containers we can be run DOCKER CONTAINER PRUNE
+To remove all the docker containers we can run 
+```
+docker container prune
+```
+
+below are screenshots showcasing the configuration and tasks we did with docker and containers:
+
+command to start Apache:
+![alt text](../images/session5/apacheStart.png "Figure apacheStart.png")
+
+refreshing the list of available packages:
+![alt text](../images/session5/aptUpdate.png "Figure aptUpdate.png")
+
+utilising Apache inside docker:
+![alt text](../images/session5/docker2Apache.png "Figure docker2Apache.png")
+
+running a docker exec command - that allows us to run commands inside containers:
+![alt text](../images/session5/dockerEXEC.png "Figure dockerEXEC.png")
+
+building and running the Apache playbook inside docker:
+![alt text](../images/session5/dockerFile&Run.png "Figure dockerFile&Run.png")
+
+listing the running containers:
+![alt text](../images/session5/dockerPS.png "Figure dockerPS.png")
+
+stopping the docker containers:
+![alt text](../images/session5/dockerStop.png "Figure dockerStop.png")
+
+showing the IP configuration after having installed net tools:
+![alt text](../images/session5/ifconfig2.png "Figure ifconfig2.png")
+
+showing connectivity between the running docker containers using ping:
+
+![alt text](../images/session5/ping.png "Figure ping.png")
+
+showing the network information for packet travel:
+![alt text](../images/session5/route.png "Figure route.png")
+
 
