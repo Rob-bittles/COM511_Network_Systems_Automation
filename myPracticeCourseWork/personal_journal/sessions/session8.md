@@ -63,5 +63,27 @@ kubectl get all - provides more details on our running system - shows pods, serv
 
 kubectl describe pod - described a particular pod allows us to see detail of the pods and its lifecycle events
 
+Below are screenshots that showcase the deployment and usefulness of Kubernetes: 
 
+Creating and deploying the nginx pods and displaying them:
+![alt text](../images/session8/8.1/8_1.deployment&Pod.png "Figure 8_1.deployment&Pod.png")
 
+Command to showcase all the pods and the information contained in the pods:
+![alt text](../images/session8/8.1/8_3.getall.png "Figure 8_3.getall.png")
+
+Showcasing all of the information about a specific pod:
+![alt text](../images/session8/8.1/8_4DescribePod.png "Figure 8_4DescribePod.png")
+
+showcasing the logs for a specific pod:
+![alt text](../images/session8/8.1/8_5.logs.png "Figure 8_5.logs.png")
+
+How to expose port 80 for a pod:
+![alt text](../images/session8/8.1/8_6.ExposePort80.png "Figure 8_6.ExposePort80.png")
+
+Showcasing how to delete the pod:
+![alt text](../images/session8/8.1/8_8.delete.png "Figure 8_8.delete.png")
+
+Deleting a specific pod requires the specification of a pod - such as the pods name.
+
+Showcasing what Kubernetes looks like in Docker Desktop:
+![alt text](../images/session8/8.1/kubernetes_running.png "Figure kubernetes_running.png")
