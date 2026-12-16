@@ -21,10 +21,12 @@ vagrant suspend - this hibernates the machine
 vagrant destroy - destroys the VM
 ```
 
+Running a VM:
 ![alt text](../images/session1/session1_command_run_vm.png "Figure session1_command_run_vm.png")
 
+Destroying a vm
+![alt text](../images/session1/session1_destory_vm_command.png "Figure session1_destory_vm_command.png")
 
-session1_destory_vm_command.png
 
 
 -a----        09/12/2026     09:59          94601 session1_log_in_vm.png
