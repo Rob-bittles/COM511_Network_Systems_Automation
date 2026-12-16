@@ -26,7 +26,7 @@ showing the PXE boot guy where we can select a HTTP pxe boot:
 
 
 Screenshot showcasing the installation process of the Linux kernel:
-
+![alt text](../images/session4/linux_kernel.png "Figure  linux_kernel.png")
 
 screenshot showcasing the installation of the ubuntu machine:
 ![alt text](../images/session4/subiquity.png "Figure subiquity.png")
