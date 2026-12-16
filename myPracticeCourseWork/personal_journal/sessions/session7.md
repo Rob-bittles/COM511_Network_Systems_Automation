@@ -68,3 +68,25 @@ Centralised Credentials - Securely stores and manages access keys, SSH credentia
 
 Semaphore is an open source self hosted web interface and API control center designed to manage and run DevOps automation tools. It has a specific documentation page. 
 
+
+below are the screenshots showcasing the functionality of OpenNMS and Ansible semaphore.
+
+Below are the screenshots for OpenNMS:
+
+building the necessary docker image to run openNMS:
+![alt text](../images/session7/7-1/dockerup.png "Figure dockerup.png")
+
+below is a screenshot showing what OpenNMS window looks like
+![alt text](../images/session7/7-1/openms.png "Figure openms.png")
+
+showcasing the necessary steps to show what how a node is created:
+![alt text](../images/session7/7-1/minion.png "Figure minion.png")
+
+showcasing the view of all the current nodes that openNMS is monitoring:
+![alt text](../images/session7/7-1/nodes.png "Figure nodes.png")
+
+showcasing the created node "minion" can be pinged:
+![alt text](../images/session7/7-1/minionPing.png "Figure minionPing.png")
+
+showing the configuration of the docker container:
+![alt text](../images/session7/7-1/showconfig.png "Figure showconfig.png")
