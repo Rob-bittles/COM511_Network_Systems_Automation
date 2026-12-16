@@ -17,11 +17,7 @@ these include, TFTP server address and the name of the NBP (Network Bootstrap Pr
 
 This will be crucial for SCC because it makes the provisioning of a server on the regional offices efficient with minimal overhead, without creating any configuration differences between the sites.
 
-
-
-There is a screenshot of what a PXE boot option looks like that is contained within this file path in the Git Repo
-
-COM511\_Network\_Systems\_Automation\\myPracticeCourseWork\\personal\_journal\\images
+During the pxe reboot that is necessary to log into Ubuntu instead of Rocky Linux (as this was previously installed on the hard disk). An error was encountered that meant that we were unable to find attached network devices like was supposed to happen so we changed the VM Settings to install form the hard disk instead of the Network devices. This is what allowed us to log into the ubuntu machine.
 
 
 
