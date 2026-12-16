@@ -24,7 +24,9 @@ vagrant destroy - destroys the VM
 Running a VM:
 ![alt text](../images/session1/session1_command_run_vm.png "Figure session1_command_run_vm.png")
 
+
 Destroying a vm
+
 ![alt text](../images/session1/session1_destory_vm_command.png "Figure session1_destory_vm_command.png")
 
 
