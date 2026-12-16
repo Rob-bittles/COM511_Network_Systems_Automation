@@ -38,3 +38,38 @@ BELOW THIS LINE IS AN EXPERT OF WHAT AN APACHE PLAYBOOK LOOKS LIKE
 
 
 when working with multiple vm, ensure you exit the vm before trying to ssh into another one - applies when trying to revalidate keys pinging them - Ansible project 1
+
+
+Below are screenshots for what the configuration looks like:
+
+revalidating ssh keys:
+
+![alt text](../images/session2/session2ansible1_sshing_revalidate_keys.png "Figure session2ansible1_sshing_revalidate_keys.png")
+
+running the Ansible playbook:
+![alt text](../images/session2/session2ansible2_running_playbook.png "Figure session2ansible2_running_playbook.png")
+
+checking the status of the VM:
+![alt text](../images/session2/session2_2_checking_vm_status.png "Figure session2_2_checking_vm_status.png")
+
+logging into the separate VMs:
+![alt text](../images/session2/session2_2_logging_into_the_vms.png "Figure
+session2_2_logging_into_the_vms.png")
+
+logging into VMs without specific password:
+![alt text](../images/session2/session2_2_passowrd_long_specific_vms.png "Figure session2_2_passowrd_long_specific_vms.png")
+
+swapping from one VM into another using ansible controller:
+![alt text](../images/session2/session2_2_swapping_vm_from_ansible.png "Figure session2_2_swapping_vm_from_ansible.png")
+
+switching into the ansible controller VM:
+![alt text](../images/session2/session2_2_switching_into_ansible_vm.png "Figure session2_2_switching_into_ansible_vm.png")
+
+copying the generated Apache webpage:
+![alt text](../images/session2/session2_copy_webpage_apache_vm.png "Figure session2_copy_webpage_apache_vm.png")
+
+seeing the copied web page in the files:
+![alt text](../images/session2/session2_rocky_linux_apache_vm_webpage.png "Figure session2_rocky_linux_apache_vm_webpage.png")
+
+showing that Apache is running:
+![alt text](../images/session2/session2_vm_running_apache.png "Figure session2_vm_running_apache.png")
