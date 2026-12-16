@@ -90,3 +90,13 @@ showcasing the created node "minion" can be pinged:
 
 showing the configuration of the docker container:
 ![alt text](../images/session7/7-1/showconfig.png "Figure showconfig.png")
+
+below are screenshots for semaphore showing its functionality:
+
+showcasing that semaphore has been built inside docker:
+![alt text](../images/session7/7-2/sempahore.png "Figure sempahore.png")
+
+showcasing what the semaphore task board looks like to monitor the projects:
+
+![alt text](../images/session7/7-2/sempahoreTask.png "Figure sempahoreTask.png")
+sempahoreTask
