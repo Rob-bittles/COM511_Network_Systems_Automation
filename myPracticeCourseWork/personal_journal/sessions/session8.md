@@ -87,3 +87,10 @@ Deleting a specific pod requires the specification of a pod - such as the pods n
 
 Showcasing what Kubernetes looks like in Docker Desktop:
 ![alt text](../images/session8/8.1/kubernetes_running.png "Figure kubernetes_running.png")
+
+
+Below are some screenshots that revolve around the scalability of Kubernetes:
+![alt text](../images/session8/8.2/scaling.png "Figure scaling.png")
+
+Showcasing that Kubernetes can be used to run applications:
+![alt text](../images/session8/8.2/DemoApp.png "Figure DemoApp.png")
