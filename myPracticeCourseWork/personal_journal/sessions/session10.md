@@ -26,3 +26,26 @@ This lab showed how we can create networks using GNS3, and how it can be used to
 
 Below are some screenshots showcasing GNS3:
 
+Showcasing the VM that is running GNS3 spinning up:
+![alt text](../images/session10/Vagrant_GNS3_upp.png "Figure Vagrant_GNS3_upp.png")
+
+showcasing a successful connection to the GNS3 inside the VM:
+![alt text](../images/session10/Remote_connection_success.png "Figure Remote_connection_success.png")
+
+Showcasing the importing the necessary c7200 router:
+![alt text](../images/session10/Router_Import.png "Figure Router_Import.png")
+
+Showcasing the network configuration created in GNS3:
+![alt text](../images/session10/network_setup.png "Figure network_setup.png")
+
+Showcasing the router configuration:
+![alt text](../images/session10/Router_Config.png "Figure Router_Config.png")
+
+Showcasing pinging the router and utilising SSH:
+![alt text](../images/session10/Router_ping&ssh.png "Figure Router_ping&ssh.png")
+
+Showcasing running the Ansible playbook and configuring a banner and loopback interface:
+![alt text](../images/session10/ansible_idempotency.png "Figure ansible_idempotency.png")
+
+Showcasing the facts related the Ansible playbook that we have just run:
+![alt text](../images/session10/ansible_yml&ini_run.png "Figure ansible_yml&ini_run.png")
