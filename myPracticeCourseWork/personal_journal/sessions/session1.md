@@ -10,7 +10,7 @@ When creating a VM we need to ensure that there is a vagrant file, this can be c
 	of course the type of Linux etc will change depending on the OS your using
 
 commonly used commands
-
+```
 vagrant up - starts the VM
 vagrant ssh - allows a login into the VM
 ls /vagrant - allows for the vagrant file to be located and for commands to be inputted into that file
@@ -19,6 +19,21 @@ vagrant box list - lists all of the boxes in the system
 vagrant halt - this shutdowns the virtual machine
 vagrant suspend - this hibernates the machine
 vagrant destroy - destroys the VM
+```
+
+![alt text](../../images/session1/session1_command_run_vm.png "Figure session1_command_run_vm.png")
+
+
+session1_destory_vm_command.png
+
+
+-a----        09/12/2026     09:59          94601 session1_log_in_vm.png
+-a----        09/12/2026     10:00          10156 session1_seeing_injected_file_command.png
+-a----        09/12/2026     10:04          46790 session1_show_running_boxes.png
+-a----        09/12/2026     10:05          26105 session1_stopping_the_vm_command.png
+-a----        09/12/2026     10:03          14774 session1_vm_exit_command.png
+
+
 
 setting up apache inside an ubuntu vm - and altering the necessary commands inside the VM file
 the lines that need to be uncommeted in the Vagrantfile are
