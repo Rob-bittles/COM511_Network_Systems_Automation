@@ -22,5 +22,21 @@ In this session we are running multiple containers and in order to see all of th
 
 and if we wish to see the logs of a specific container we can run a command DOCKER COMPOSE LOGS -F <CONTAINER NAME>
 
+below are screenshots showing the completion of the tasks for this lab:
 
+showing the installation of wordpress and nginx:
+![alt text](../images/session6/3-4.png "Figure 3-4.png")
+
+showing how to build a docker image run a container from it and show all running containers
+![alt text](../images/session6/6-1.png "Figure 6-1.png")
+
+displaying the docker compose logs:
+![alt text](../images/session6/6-3.1.png "Figure 6-3.1.png")
+
+displaying the wordpress site running:
+![alt text](../images/session6/6-3.png "Figure 6-3.png")
+
+showing the server connectivity:
+
+![alt text](../images/session6/minecraft.png "Figure minecraft.png")
 
